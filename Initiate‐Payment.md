@@ -1,0 +1,1 @@
+Initiate Payment API is the intake API. It's the main gateway for all payments. It's linked to all the customer channels to initate PAyment INitiation (PAIN messages)
